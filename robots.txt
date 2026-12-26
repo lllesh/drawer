@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lovely-pattern-345959.framer.app/sitemap.xml
